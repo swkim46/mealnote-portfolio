@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Seoul",
-  "through": "2026-11-28",
+  "through": "2026-11-29",
   "series": [
     {
       "date": "2026-10-23",
@@ -224,6 +224,12 @@
       "members_total": 50,
       "active_members": 6,
       "meals_total": 1212
+    },
+    {
+      "date": "2026-11-29",
+      "members_total": 50,
+      "active_members": 5,
+      "meals_total": 1225
     }
   ]
 }
