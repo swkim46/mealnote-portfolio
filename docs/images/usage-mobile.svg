@@ -41,7 +41,7 @@ z
      <g id="line2d_1"/>
      <g id="text_1">
       <!-- 10/23 -->
-      <g style="fill: #666666" transform="translate(36.017698 240.290728) scale(0.1 -0.1)">
+      <g style="fill: #666666" transform="translate(35.98944 240.290728) scale(0.1 -0.1)">
        <defs>
         <path id="NanumGothic-31" d="M 2362,-211
 Q 2362,-301,2272,-301
@@ -180,54 +180,8 @@ z
     <g id="xtick_2">
      <g id="line2d_2"/>
      <g id="text_2">
-      <!-- 11/07 -->
-      <g style="fill: #666666" transform="translate(136.476319 240.290728) scale(0.1 -0.1)">
-       <defs>
-        <path id="NanumGothic-37" d="M 1549,-211
-Q 1504,-301,1421,-301
-L 1101,-301
-Q 1062,-301,1046,-275
-Q 1030,-250,1050,-211
-L 2912,4083
-L 538,4083
-Q 448,4083,448,4173
-L 448,4384
-Q 448,4474,538,4474
-L 3194,4474
-Q 3328,4474,3350,4451
-Q 3373,4429,3373,4294
-L 3373,4134
-Q 3373,4083,3354,4045
-L 1549,-211
-z
-" transform="scale(0.015625)"/>
-       </defs>
-       <use xlink:href="#NanumGothic-31"/>
-       <use xlink:href="#NanumGothic-31" transform="translate(60.599991 0)"/>
-       <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
-       <use xlink:href="#NanumGothic-30" transform="translate(158.699966 0)"/>
-       <use xlink:href="#NanumGothic-37" transform="translate(219.299957 0)"/>
-      </g>
-     </g>
-    </g>
-    <g id="xtick_3">
-     <g id="line2d_3"/>
-     <g id="text_3">
-      <!-- 11/23 -->
-      <g style="fill: #666666" transform="translate(243.632181 240.290728) scale(0.1 -0.1)">
-       <use xlink:href="#NanumGothic-31"/>
-       <use xlink:href="#NanumGothic-31" transform="translate(60.599991 0)"/>
-       <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
-       <use xlink:href="#NanumGothic-32" transform="translate(158.699966 0)"/>
-       <use xlink:href="#NanumGothic-33" transform="translate(219.299957 0)"/>
-      </g>
-     </g>
-    </g>
-    <g id="xtick_4">
-     <g id="line2d_4"/>
-     <g id="text_4">
-      <!-- 12/08 -->
-      <g style="fill: #666666" transform="translate(344.090802 240.290728) scale(0.1 -0.1)">
+      <!-- 11/08 -->
+      <g style="fill: #666666" transform="translate(140.88463 240.290728) scale(0.1 -0.1)">
        <defs>
         <path id="NanumGothic-38" d="M 2944,3360
 Q 2944,3725,2624,3936
@@ -283,10 +237,68 @@ z
 " transform="scale(0.015625)"/>
        </defs>
        <use xlink:href="#NanumGothic-31"/>
-       <use xlink:href="#NanumGothic-32" transform="translate(60.599991 0)"/>
+       <use xlink:href="#NanumGothic-31" transform="translate(60.599991 0)"/>
        <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
        <use xlink:href="#NanumGothic-30" transform="translate(158.699966 0)"/>
        <use xlink:href="#NanumGothic-38" transform="translate(219.299957 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <!-- 11/23 -->
+      <g style="fill: #666666" transform="translate(239.22387 240.290728) scale(0.1 -0.1)">
+       <use xlink:href="#NanumGothic-31"/>
+       <use xlink:href="#NanumGothic-31" transform="translate(60.599991 0)"/>
+       <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
+       <use xlink:href="#NanumGothic-32" transform="translate(158.699966 0)"/>
+       <use xlink:href="#NanumGothic-33" transform="translate(219.299957 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <!-- 12/09 -->
+      <g style="fill: #666666" transform="translate(344.11906 240.290728) scale(0.1 -0.1)">
+       <defs>
+        <path id="NanumGothic-39" d="M 2995,2925
+Q 2995,3424,2726,3763
+Q 2432,4128,1946,4128
+Q 1427,4128,1133,3802
+Q 845,3494,845,2982
+Q 845,2438,1107,2138
+L 1101,2138
+Q 1376,1843,1882,1843
+Q 2406,1843,2701,2138
+Q 2995,2445,2995,2925
+z
+M 653,-256
+Q 557,-237,570,-109
+L 589,115
+Q 602,192,691,154
+Q 851,90,1014,64
+Q 1178,38,1382,38
+Q 1830,38,2163,214
+Q 2496,390,2707,717
+Q 3027,1254,3040,2080
+Q 2650,1453,1882,1453
+Q 1293,1453,896,1754
+Q 390,2144,390,2950
+Q 390,3661,806,4083
+Q 1229,4525,1958,4525
+Q 3494,4525,3494,2259
+Q 3494,-346,1338,-346
+Q 1043,-346,653,-256
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#NanumGothic-31"/>
+       <use xlink:href="#NanumGothic-32" transform="translate(60.599991 0)"/>
+       <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
+       <use xlink:href="#NanumGothic-30" transform="translate(158.699966 0)"/>
+       <use xlink:href="#NanumGothic-39" transform="translate(219.299957 0)"/>
       </g>
      </g>
     </g>
@@ -981,53 +993,54 @@ z
     </g>
    </g>
    <g id="line2d_11">
-    <path d="M 50.011448,222.881458
-L 56.70869,222.881458
-L 63.405931,222.881458
-L 70.103172,222.881458
-L 76.800414,188.880228
-L 83.497655,173.76857
-L 90.194897,164.323784
-L 96.892138,164.323784
-L 103.589379,164.323784
-L 110.286621,164.323784
-L 116.983862,154.878998
-L 123.681103,143.545255
-L 130.378345,139.76734
-L 137.075586,139.76734
-L 143.772828,137.878383
-L 150.470069,137.878383
-L 157.16731,137.878383
-L 163.864552,137.878383
-L 170.561793,137.878383
-L 177.259034,135.989426
-L 183.956276,135.989426
-L 190.653517,135.989426
-L 197.350759,135.989426
-L 204.048,135.989426
-L 210.745241,135.989426
-L 217.442483,135.989426
-L 224.139724,135.989426
-L 230.836966,135.989426
-L 237.534207,135.989426
-L 244.231448,135.989426
-L 250.92869,135.989426
-L 257.625931,135.989426
-L 264.323172,134.100468
-L 271.020414,132.211511
-L 277.717655,132.211511
-L 284.414897,132.211511
-L 291.112138,130.322554
-L 297.809379,130.322554
-L 304.506621,130.322554
-L 311.203862,128.433597
-L 317.901103,128.433597
-L 324.598345,128.433597
-L 331.295586,128.433597
-L 337.992828,128.433597
-L 344.690069,128.433597
-L 351.38731,126.54464
-L 358.084552,126.54464
+    <path d="M 49.98319,222.881458
+L 56.539139,222.881458
+L 63.095089,222.881458
+L 69.651038,222.881458
+L 76.206987,188.880228
+L 82.762937,173.76857
+L 89.318886,164.323784
+L 95.874835,164.323784
+L 102.430785,164.323784
+L 108.986734,164.323784
+L 115.542684,154.878998
+L 122.098633,143.545255
+L 128.654582,139.76734
+L 135.210532,139.76734
+L 141.766481,137.878383
+L 148.32243,137.878383
+L 154.87838,137.878383
+L 161.434329,137.878383
+L 167.990278,137.878383
+L 174.546228,135.989426
+L 181.102177,135.989426
+L 187.658127,135.989426
+L 194.214076,135.989426
+L 200.770025,135.989426
+L 207.325975,135.989426
+L 213.881924,135.989426
+L 220.437873,135.989426
+L 226.993823,135.989426
+L 233.549772,135.989426
+L 240.105722,135.989426
+L 246.661671,135.989426
+L 253.21762,135.989426
+L 259.77357,134.100468
+L 266.329519,132.211511
+L 272.885468,132.211511
+L 279.441418,132.211511
+L 285.997367,130.322554
+L 292.553316,130.322554
+L 299.109266,130.322554
+L 305.665215,128.433597
+L 312.221165,128.433597
+L 318.777114,128.433597
+L 325.333063,128.433597
+L 331.889013,128.433597
+L 338.444962,128.433597
+L 345.000911,126.54464
+L 351.556861,126.54464
+L 358.11281,126.54464
 " clip-path="url(#p5fece9de61)" style="fill: none; stroke: #c55200; stroke-width: 2.4; stroke-linecap: square"/>
    </g>
    <g id="PathCollection_1">
@@ -1045,7 +1058,7 @@ z
 " style="stroke: #c55200"/>
     </defs>
     <g clip-path="url(#p5fece9de61)">
-     <use xlink:href="#m0599a4dbb6" x="358.084552" y="126.54464" style="fill: #c55200; stroke: #c55200"/>
+     <use xlink:href="#m0599a4dbb6" x="358.11281" y="126.54464" style="fill: #c55200; stroke: #c55200"/>
     </g>
    </g>
   </g>
@@ -1063,7 +1076,7 @@ z
      <g id="line2d_12"/>
      <g id="text_11">
       <!-- 10/23 -->
-      <g style="fill: #666666" transform="translate(36.017698 489.48952) scale(0.1 -0.1)">
+      <g style="fill: #666666" transform="translate(35.98944 489.48952) scale(0.1 -0.1)">
        <use xlink:href="#NanumGothic-31"/>
        <use xlink:href="#NanumGothic-30" transform="translate(60.599991 0)"/>
        <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
@@ -1075,13 +1088,13 @@ z
     <g id="xtick_6">
      <g id="line2d_13"/>
      <g id="text_12">
-      <!-- 11/07 -->
-      <g style="fill: #666666" transform="translate(136.476319 489.48952) scale(0.1 -0.1)">
+      <!-- 11/08 -->
+      <g style="fill: #666666" transform="translate(140.88463 489.48952) scale(0.1 -0.1)">
        <use xlink:href="#NanumGothic-31"/>
        <use xlink:href="#NanumGothic-31" transform="translate(60.599991 0)"/>
        <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
        <use xlink:href="#NanumGothic-30" transform="translate(158.699966 0)"/>
-       <use xlink:href="#NanumGothic-37" transform="translate(219.299957 0)"/>
+       <use xlink:href="#NanumGothic-38" transform="translate(219.299957 0)"/>
       </g>
      </g>
     </g>
@@ -1089,7 +1102,7 @@ z
      <g id="line2d_14"/>
      <g id="text_13">
       <!-- 11/23 -->
-      <g style="fill: #666666" transform="translate(243.632181 489.48952) scale(0.1 -0.1)">
+      <g style="fill: #666666" transform="translate(239.22387 489.48952) scale(0.1 -0.1)">
        <use xlink:href="#NanumGothic-31"/>
        <use xlink:href="#NanumGothic-31" transform="translate(60.599991 0)"/>
        <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
@@ -1101,13 +1114,13 @@ z
     <g id="xtick_8">
      <g id="line2d_15"/>
      <g id="text_14">
-      <!-- 12/08 -->
-      <g style="fill: #666666" transform="translate(344.090802 489.48952) scale(0.1 -0.1)">
+      <!-- 12/09 -->
+      <g style="fill: #666666" transform="translate(344.11906 489.48952) scale(0.1 -0.1)">
        <use xlink:href="#NanumGothic-31"/>
        <use xlink:href="#NanumGothic-32" transform="translate(60.599991 0)"/>
        <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
        <use xlink:href="#NanumGothic-30" transform="translate(158.699966 0)"/>
-       <use xlink:href="#NanumGothic-38" transform="translate(219.299957 0)"/>
+       <use xlink:href="#NanumGothic-39" transform="translate(219.299957 0)"/>
       </g>
      </g>
     </g>
@@ -2094,7 +2107,7 @@ z
     </g>
    </g>
    <g id="text_20">
-    <!-- 12명 -->
+    <!-- 11명 -->
     <g style="fill: #2563eb" transform="translate(48.672 351.108408) scale(0.29 -0.29)">
      <defs>
       <path id="NanumGothicBold-31" d="M 1830,-346
@@ -2119,58 +2132,59 @@ z
 " transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#NanumGothicBold-31"/>
-     <use xlink:href="#NanumGothicBold-32" transform="translate(60.599991 0)"/>
+     <use xlink:href="#NanumGothicBold-31" transform="translate(60.599991 0)"/>
      <use xlink:href="#NanumGothicBold-ba85" transform="translate(121.199982 0)"/>
     </g>
    </g>
    <g id="line2d_22">
-    <path d="M 50.011448,469.698522
-L 56.70869,473.969208
-L 63.405931,473.969208
-L 70.103172,469.698522
-L 76.800414,431.262349
-L 83.497655,397.096862
-L 90.194897,384.284804
-L 96.892138,414.179605
-L 103.589379,435.533035
-L 110.286621,435.533035
-L 116.983862,397.096862
-L 123.681103,375.743432
-L 130.378345,380.014118
-L 137.075586,388.55549
-L 143.772828,409.908919
-L 150.470069,431.262349
-L 157.16731,439.80372
-L 163.864552,431.262349
-L 170.561793,414.179605
-L 177.259034,405.638233
-L 183.956276,388.55549
-L 190.653517,418.450291
-L 197.350759,426.991663
-L 204.048,444.074406
-L 210.745241,409.908919
-L 217.442483,409.908919
-L 224.139724,414.179605
-L 230.836966,409.908919
-L 237.534207,426.991663
-L 244.231448,444.074406
-L 250.92869,448.345092
-L 257.625931,426.991663
-L 264.323172,422.720977
-L 271.020414,426.991663
-L 277.717655,414.179605
-L 284.414897,435.533035
-L 291.112138,448.345092
-L 297.809379,452.615778
-L 304.506621,422.720977
-L 311.203862,422.720977
-L 317.901103,422.720977
-L 324.598345,422.720977
-L 331.295586,426.991663
-L 337.992828,448.345092
-L 344.690069,439.80372
-L 351.38731,426.991663
-L 358.084552,422.720977
+    <path d="M 49.98319,469.698522
+L 56.539139,473.969208
+L 63.095089,473.969208
+L 69.651038,469.698522
+L 76.206987,431.262349
+L 82.762937,397.096862
+L 89.318886,384.284804
+L 95.874835,414.179605
+L 102.430785,435.533035
+L 108.986734,435.533035
+L 115.542684,397.096862
+L 122.098633,375.743432
+L 128.654582,380.014118
+L 135.210532,388.55549
+L 141.766481,409.908919
+L 148.32243,431.262349
+L 154.87838,439.80372
+L 161.434329,431.262349
+L 167.990278,414.179605
+L 174.546228,405.638233
+L 181.102177,388.55549
+L 187.658127,418.450291
+L 194.214076,426.991663
+L 200.770025,444.074406
+L 207.325975,409.908919
+L 213.881924,409.908919
+L 220.437873,414.179605
+L 226.993823,409.908919
+L 233.549772,426.991663
+L 240.105722,444.074406
+L 246.661671,448.345092
+L 253.21762,426.991663
+L 259.77357,422.720977
+L 266.329519,426.991663
+L 272.885468,414.179605
+L 279.441418,435.533035
+L 285.997367,448.345092
+L 292.553316,452.615778
+L 299.109266,422.720977
+L 305.665215,422.720977
+L 312.221165,422.720977
+L 318.777114,422.720977
+L 325.333063,426.991663
+L 331.889013,448.345092
+L 338.444962,439.80372
+L 345.000911,426.991663
+L 351.556861,422.720977
+L 358.11281,426.991663
 " clip-path="url(#pa8d90eb28a)" style="fill: none; stroke: #2563eb; stroke-width: 2.4; stroke-linecap: square"/>
    </g>
    <g id="PathCollection_2">
@@ -2188,7 +2202,7 @@ z
 " style="stroke: #2563eb"/>
     </defs>
     <g clip-path="url(#pa8d90eb28a)">
-     <use xlink:href="#me64ee02649" x="358.084552" y="422.720977" style="fill: #2563eb; stroke: #2563eb"/>
+     <use xlink:href="#me64ee02649" x="358.11281" y="426.991663" style="fill: #2563eb; stroke: #2563eb"/>
     </g>
    </g>
   </g>
@@ -2206,7 +2220,7 @@ z
      <g id="line2d_23"/>
      <g id="text_21">
       <!-- 10/23 -->
-      <g style="fill: #666666" transform="translate(36.017698 738.688313) scale(0.1 -0.1)">
+      <g style="fill: #666666" transform="translate(35.98944 738.688313) scale(0.1 -0.1)">
        <use xlink:href="#NanumGothic-31"/>
        <use xlink:href="#NanumGothic-30" transform="translate(60.599991 0)"/>
        <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
@@ -2218,13 +2232,13 @@ z
     <g id="xtick_10">
      <g id="line2d_24"/>
      <g id="text_22">
-      <!-- 11/07 -->
-      <g style="fill: #666666" transform="translate(136.476319 738.688313) scale(0.1 -0.1)">
+      <!-- 11/08 -->
+      <g style="fill: #666666" transform="translate(140.88463 738.688313) scale(0.1 -0.1)">
        <use xlink:href="#NanumGothic-31"/>
        <use xlink:href="#NanumGothic-31" transform="translate(60.599991 0)"/>
        <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
        <use xlink:href="#NanumGothic-30" transform="translate(158.699966 0)"/>
-       <use xlink:href="#NanumGothic-37" transform="translate(219.299957 0)"/>
+       <use xlink:href="#NanumGothic-38" transform="translate(219.299957 0)"/>
       </g>
      </g>
     </g>
@@ -2232,7 +2246,7 @@ z
      <g id="line2d_25"/>
      <g id="text_23">
       <!-- 11/23 -->
-      <g style="fill: #666666" transform="translate(243.632181 738.688313) scale(0.1 -0.1)">
+      <g style="fill: #666666" transform="translate(239.22387 738.688313) scale(0.1 -0.1)">
        <use xlink:href="#NanumGothic-31"/>
        <use xlink:href="#NanumGothic-31" transform="translate(60.599991 0)"/>
        <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
@@ -2244,13 +2258,13 @@ z
     <g id="xtick_12">
      <g id="line2d_26"/>
      <g id="text_24">
-      <!-- 12/08 -->
-      <g style="fill: #666666" transform="translate(344.090802 738.688313) scale(0.1 -0.1)">
+      <!-- 12/09 -->
+      <g style="fill: #666666" transform="translate(344.11906 738.688313) scale(0.1 -0.1)">
        <use xlink:href="#NanumGothic-31"/>
        <use xlink:href="#NanumGothic-32" transform="translate(60.599991 0)"/>
        <use xlink:href="#NanumGothic-2f" transform="translate(121.199982 0)"/>
        <use xlink:href="#NanumGothic-30" transform="translate(158.699966 0)"/>
-       <use xlink:href="#NanumGothic-38" transform="translate(219.299957 0)"/>
+       <use xlink:href="#NanumGothic-39" transform="translate(219.299957 0)"/>
       </g>
      </g>
     </g>
@@ -2272,14 +2286,14 @@ L 359.424,723.168
     </g>
     <g id="ytick_8">
      <g id="line2d_29">
-      <path d="M 48.672,683.719897
-L 359.424,683.719897
+      <path d="M 48.672,684.445618
+L 359.424,684.445618
 " clip-path="url(#p03c8f12d7c)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_30"/>
      <g id="text_26">
       <!-- 600 -->
-      <g style="fill: #666666" transform="translate(22.493875 687.480054) scale(0.1 -0.1)">
+      <g style="fill: #666666" transform="translate(22.493875 688.205774) scale(0.1 -0.1)">
        <defs>
         <path id="NanumGothic-36" d="M 3078,1203
 Q 3078,1722,2810,2022
@@ -2324,14 +2338,14 @@ z
     </g>
     <g id="ytick_9">
      <g id="line2d_31">
-      <path d="M 48.672,644.271795
-L 359.424,644.271795
+      <path d="M 48.672,645.723236
+L 359.424,645.723236
 " clip-path="url(#p03c8f12d7c)" style="fill: none; stroke: #e5e7eb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_32"/>
      <g id="text_27">
       <!-- 1200 -->
-      <g style="fill: #666666" transform="translate(16.4345 648.031951) scale(0.1 -0.1)">
+      <g style="fill: #666666" transform="translate(16.4345 649.483392) scale(0.1 -0.1)">
        <use xlink:href="#NanumGothic-31"/>
        <use xlink:href="#NanumGothic-32" transform="translate(60.599991 0)"/>
        <use xlink:href="#NanumGothic-30" transform="translate(121.199982 0)"/>
@@ -2594,7 +2608,7 @@ z
     </g>
    </g>
    <g id="text_30">
-    <!-- 1,494건 -->
+    <!-- 1,522건 -->
     <g style="fill: #15803d" transform="translate(48.672 600.3072) scale(0.29 -0.29)">
      <defs>
       <path id="NanumGothicBold-2c" d="M 1069,-1139
@@ -2610,85 +2624,6 @@ L 1427,128
 Q 1510,128,1516,86
 Q 1523,45,1510,6
 L 1069,-1139
-z
-" transform="scale(0.015625)"/>
-      <path id="NanumGothicBold-34" d="M 3008,742
-L 3008,-230
-Q 3008,-301,2989,-323
-Q 2970,-346,2899,-346
-L 2438,-346
-Q 2368,-346,2345,-320
-Q 2323,-294,2323,-230
-L 2323,742
-L 275,742
-Q 211,742,192,755
-Q 173,768,173,819
-L 173,1293
-Q 173,1338,198,1382
-Q 224,1427,250,1459
-L 2227,4435
-Q 2266,4486,2282,4502
-Q 2298,4518,2362,4518
-L 2944,4518
-Q 2995,4518,3001,4499
-Q 3008,4480,3008,4422
-L 3008,1402
-L 3603,1402
-Q 3661,1402,3680,1386
-Q 3699,1370,3699,1306
-L 3699,838
-Q 3699,774,3680,758
-Q 3661,742,3603,742
-L 3008,742
-z
-M 947,1402
-L 2323,1402
-L 2323,3488
-L 947,1402
-z
-" transform="scale(0.015625)"/>
-      <path id="NanumGothicBold-39" d="M 1382,-397
-Q 1197,-397,969,-365
-Q 742,-333,595,-282
-Q 538,-262,544,-198
-L 563,314
-Q 576,403,666,365
-Q 832,301,1021,281
-Q 1210,262,1434,262
-Q 1766,262,2000,374
-Q 2234,486,2394,684
-Q 2554,883,2646,1152
-Q 2739,1421,2784,1728
-Q 2726,1651,2627,1577
-Q 2528,1504,2409,1449
-Q 2291,1395,2163,1360
-Q 2035,1325,1914,1325
-Q 1568,1325,1283,1437
-Q 998,1549,793,1757
-Q 589,1965,477,2256
-Q 365,2547,365,2912
-Q 365,3264,473,3568
-Q 582,3872,790,4096
-Q 998,4320,1292,4448
-Q 1587,4576,1952,4576
-Q 2707,4576,3113,4009
-Q 3520,3443,3520,2246
-Q 3520,1709,3411,1225
-Q 3302,742,3049,384
-Q 2797,26,2387,-185
-Q 1978,-397,1382,-397
-z
-M 1939,3942
-Q 1555,3942,1312,3673
-Q 1069,3405,1069,2944
-Q 1069,2502,1283,2246
-Q 1498,1990,1888,1990
-Q 2304,1990,2541,2243
-Q 2778,2496,2778,2886
-Q 2778,3104,2714,3296
-Q 2650,3488,2538,3632
-Q 2426,3776,2272,3859
-Q 2118,3942,1939,3942
 z
 " transform="scale(0.015625)"/>
       <path id="NanumGothicBold-ac74" d="M 5472,-826
@@ -2757,60 +2692,61 @@ z
      </defs>
      <use xlink:href="#NanumGothicBold-31"/>
      <use xlink:href="#NanumGothicBold-2c" transform="translate(60.599991 0)"/>
-     <use xlink:href="#NanumGothicBold-34" transform="translate(90.899979 0)"/>
-     <use xlink:href="#NanumGothicBold-39" transform="translate(151.499969 0)"/>
-     <use xlink:href="#NanumGothicBold-34" transform="translate(212.09996 0)"/>
+     <use xlink:href="#NanumGothicBold-35" transform="translate(90.899979 0)"/>
+     <use xlink:href="#NanumGothicBold-32" transform="translate(151.499969 0)"/>
+     <use xlink:href="#NanumGothicBold-32" transform="translate(212.09996 0)"/>
      <use xlink:href="#NanumGothicBold-ac74" transform="translate(272.699951 0)"/>
     </g>
    </g>
    <g id="line2d_33">
-    <path d="M 50.011448,722.970759
-L 56.70869,722.970759
-L 63.405931,722.970759
-L 70.103172,722.839266
-L 76.800414,721.327089
-L 83.497655,718.236987
-L 90.194897,714.423671
-L 96.892138,711.596557
-L 103.589379,710.084379
-L 110.286621,708.572202
-L 116.983862,705.482101
-L 123.681103,701.142809
-L 130.378345,697.132252
-L 137.075586,693.318936
-L 143.772828,690.228834
-L 150.470069,688.45367
-L 157.16731,687.138733
-L 163.864552,684.90334
-L 170.561793,682.273467
-L 177.259034,678.920378
-L 183.956276,675.830277
-L 190.653517,673.594884
-L 197.350759,672.082707
-L 204.048,670.76777
-L 210.745241,667.611922
-L 217.442483,664.521821
-L 224.139724,662.154935
-L 230.836966,659.788048
-L 237.534207,657.289669
-L 244.231448,656.040479
-L 250.92869,654.988529
-L 257.625931,652.818884
-L 264.323172,650.583491
-L 271.020414,648.282352
-L 277.717655,645.981213
-L 284.414897,644.206048
-L 291.112138,643.482833
-L 297.809379,642.628124
-L 304.506621,640.524225
-L 311.203862,638.354579
-L 317.901103,635.987693
-L 324.598345,633.752301
-L 331.295586,631.845642
-L 337.992828,630.530706
-L 344.690069,629.478756
-L 351.38731,627.769339
-L 358.084552,624.942224
+    <path d="M 49.98319,722.974388
+L 56.539139,722.974388
+L 63.095089,722.974388
+L 69.651038,722.845313
+L 76.206987,721.360956
+L 82.762937,718.327702
+L 89.318886,714.584539
+L 95.874835,711.809435
+L 102.430785,710.325077
+L 108.986734,708.840719
+L 115.542684,705.807465
+L 122.098633,701.548003
+L 128.654582,697.611228
+L 135.210532,693.868064
+L 141.766481,690.834811
+L 148.32243,689.092304
+L 154.87838,687.801558
+L 161.434329,685.60729
+L 167.990278,683.025797
+L 174.546228,679.734395
+L 181.102177,676.701142
+L 187.658127,674.506873
+L 194.214076,673.022515
+L 200.770025,671.731769
+L 207.325975,668.633979
+L 213.881924,665.600726
+L 220.437873,663.277383
+L 226.993823,660.95404
+L 233.549772,658.501622
+L 240.105722,657.275413
+L 246.661671,656.242817
+L 253.21762,654.113086
+L 259.77357,651.918817
+L 266.329519,649.660012
+L 272.885468,647.401206
+L 279.441418,645.658699
+L 285.997367,644.948788
+L 292.553316,644.109804
+L 299.109266,642.04461
+L 305.665215,639.914879
+L 312.221165,637.591536
+L 318.777114,635.397268
+L 325.333063,633.525686
+L 331.889013,632.23494
+L 338.444962,631.202343
+L 345.000911,629.524373
+L 351.556861,626.749269
+L 358.11281,624.942224
 " clip-path="url(#p03c8f12d7c)" style="fill: none; stroke: #15803d; stroke-width: 2.4; stroke-linecap: square"/>
    </g>
    <g id="PathCollection_3">
@@ -2828,7 +2764,7 @@ z
 " style="stroke: #15803d"/>
     </defs>
     <g clip-path="url(#p03c8f12d7c)">
-     <use xlink:href="#m04d05963d7" x="358.084552" y="624.942224" style="fill: #15803d; stroke: #15803d"/>
+     <use xlink:href="#m04d05963d7" x="358.11281" y="624.942224" style="fill: #15803d; stroke: #15803d"/>
     </g>
    </g>
   </g>
